@@ -1,0 +1,13 @@
+{% if shop.metafields.announcement.banner_text.value != blank %}
+  <div class="announcement-banner" style="background: #204ecf; color: white; padding: 1rem; text-align: center;">
+    {{ shop.metafields.announcement.banner_text.value }}
+  </div>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Announcement Banner",
+  "target": "body",
+  "settings": []
+}
+{% endschema %}
