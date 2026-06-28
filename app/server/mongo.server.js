@@ -4,7 +4,7 @@ import { MongoClient } from "mongodb";
 const uri = process.env.MONGODB_URI ;
 if (!process.env.MONGODB_URI) {
   console.warn(
-    "[mongo.server] WARNING: MONGODB_URI not set. Falling back to local MongoDB at mongodb://localhost:27017/shopify-announcement-app",
+    "[mongo.server] WARNING: MONGODB_URI not set. Falling back to local MongoDB",
   );
 }
 console.log("[mongo.server] Connecting to MongoDB URI:", uri);
